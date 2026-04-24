@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IIE Connect — Full Stack (React + Django REST API)
 
 ## Project Structure
@@ -154,3 +155,6 @@ question,option_a,option_b,option_c,option_d,correct_answer,marks
 npm run build   # Outputs to dist/
 ```
 Serve `dist/` via nginx or any static host.
+=======
+# IIE-Connect
+>>>>>>> 14318f5d3c21ed3b052b6dd185f138fd9a396069
